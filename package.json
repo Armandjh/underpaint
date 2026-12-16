@@ -1,0 +1,12 @@
+{
+  "name": "underpaint",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "One masterpiece. One study. Every day.",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "paintings": "node tools/fetch-paintings.mjs",
+    "icons": "node tools/make-icons.mjs"
+  }
+}

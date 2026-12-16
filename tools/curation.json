@@ -1,0 +1,12 @@
+[
+  { "aicId": 64818,  "mood": "calm",     "color": "warm", "subject": "landscape",  "difficulty": 1 },
+  { "aicId": 28560,  "mood": "bright",   "color": "warm", "subject": "interior",   "difficulty": 2 },
+  { "aicId": 25865,  "mood": "moody",    "color": "cool", "subject": "figures",    "difficulty": 3 },
+  { "aicId": 111436, "mood": "calm",     "color": "warm", "subject": "still life", "difficulty": 2 },
+  { "aicId": 76571,  "mood": "dramatic", "color": "warm", "subject": "landscape",  "difficulty": 2 },
+  { "aicId": 95998,  "mood": "moody",    "color": "warm", "subject": "portrait",   "difficulty": 2 },
+  { "aicId": 16568,  "mood": "calm",     "color": "cool", "subject": "landscape",  "difficulty": 1 },
+  { "aicId": 20684,  "mood": "moody",    "color": "cool", "subject": "city",       "difficulty": 3 },
+  { "aicId": 100829, "mood": "moody",    "color": "cool", "subject": "still life", "difficulty": 2 },
+  { "aicId": 94841,  "mood": "calm",     "color": "warm", "subject": "figures",    "difficulty": 2 }
+]

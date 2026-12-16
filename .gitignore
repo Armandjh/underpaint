@@ -1,0 +1,6 @@
+# Local-only files
+.claude/*
+!.claude/launch.json
+node_modules/
+.DS_Store
+Thumbs.db
